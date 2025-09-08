@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech & Lifestyle Weekly</title>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #222;
+      padding-top: 100px;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    #site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #ffffff;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 1000;
+    }
+
+    .logo {
+      max-width: 90px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: #2d6a4f;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.3rem 0.6rem;
+      border-radius: 8px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background: #ffdde6;
+      color: #1b4332;
+    }
+
+    /* Gradient Text */
+    .gradient-text {
+      background: linear-gradient(90deg, #ff7f9c, #2d6a4f);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: linear-gradient(to bottom right, #ffffff, #e9f5ec);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      animation: slideDown 1.2s ease forwards;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #444;
+      animation: fadeIn 2s ease;
+    }
+
+    /* Section Titles */
+    section h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      animation: fadeUp 1s ease;
+    }
+
+    /* Keyframes */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* Articles Grid */
+    .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    /* Article Cards */
+    .article-card, .article-item {
+      background: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .article-card:hover, .article-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+
+    .article-card img, .article-item img {
+      width: 100%;
+      height: auto;
+      border-bottom: 1px solid #eee;
+    }
+
+    .article-card h3, .article-item h3 {
+      padding: 1rem;
+      color: #1b4332;
+    }
+
+    .article-card p, .article-item p {
+      padding: 0 1rem 1rem;
+      color: #555;
+    }
+
+    /* Newsletter */
+    .newsletter {
+      text-align: center;
+      background: #f9f9f9;
+      border-radius: 15px;
+      padding: 2rem;
+      margin-top: 3rem;
+    }
+
+    .newsletter h2 {
+      margin-bottom: 1rem;
+    }
+
+    .newsletter input {
+      padding: 0.6rem 1rem;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      margin-right: 0.5rem;
+    }
+
+    .newsletter button {
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(90deg, #ff7f9c, #2d6a4f);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .newsletter button:hover {
+      opacity: 0.85;
+    }
+
+    /* Footer */
+    footer {
+      background: #2d6a4f;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-radius: 15px 15px 0 0;
+    }
+  </style>
+</head>
+
+<body>
+ <header id="site-header">
+  <img src="c:\Users\Acer-Pc\Downloads\istockphoto-2206038175-1024x1024.jpg" alt="Tech & Lifestyle Weekly" class="logo">
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#lifestyle">Lifestyle</a></li>
+      <li><a href="#tech">Tech</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <h1 class="gradient-text">Welcome to Tech & Lifestyle Weekly</h1>
+    <p>Your Weekly Dose of Tech, Style, and Wellness.</p>
+  </section>
+
+  <!-- Articles -->
+  <section id="articles">
+    <h1 class="gradient-text">Our Latest Articles</h1>
+    <div class="articles">
+      <div class="article-card">
+        <img src="c:\Users\Acer-Pc\Downloads\istockphoto-2206038175-1024x1024.jpg" alt="The Future of AI">
+        <h3>The Future of AI</h3>
+        <p>Exploring the next generation of artificial intelligence.</p>
+      </div>
+      <div class="article-card">
+        <img src="c:\Users\Acer-Pc\Downloads\IMG_8032.JPG" alt="Top Destinations">
+        <h3>Top Destinations of 2025</h3>
+        <p>Discover the world’s must-visit places this year.</p>
+      </div>
+      <div class="article-card">
+        <img src="c:\Users\Acer-Pc\Downloads\IMG_8024.JPG" alt="Tech Trends">
+        <h3>Tech Trends to Watch</h3>
+        <p>Stay ahead with the latest innovations in technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle -->
+  <section id="lifestyle">
+    <h1 class="gradient-text">Lifestyle</h1>
+    <div class="articles">
+      <div class="article-item">
+        <img src="c:\Users\Acer-Pc\Downloads\IMG_7839.JPG" alt="Modern Living">
+        <h3>Modern Living Trends</h3>
+        <p>Embrace the latest in lifestyle and home design.</p>
+      </div>
+      <div class="article-item">
+        <img src="c:\Users\Acer-Pc\Downloads\IMG_7834.JPG" alt="Healthy Habits">
+        <h3>Healthy Habits</h3>
+        <p>Daily practices to improve wellness and balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech -->
+  <section id="tech">
+    <h1 class="gradient-text">Technology</h1>
+    <div class="articles">
+      <div class="article-item">
+        <img src="images/innovation.jpg" alt="Innovation">
+        <h3>Innovation Spotlight</h3>
+        <p>Breakthroughs shaping the future of industries.</p>
+      </div>
+      <div class="article-item">
+        <img src="images/gadgets.jpg" alt="Smart Gadgets">
+        <h3>Smart Gadgets</h3>
+        <p>Top devices making life easier in 2025.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2 class="gradient-text">Subscribe to Our Newsletter</h2>
+    <form>
+      <input type="email" placeholder="Enter your email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h1 class="gradient-text">Contact Us</h1>
+    <p>Email: info@techlifestyle.com</p>
+    <p>Follow us on social media for updates!</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Tech & Lifestyle Weekly. All rights reserved.</p>
+  </footer>
+</body>
+</html>
